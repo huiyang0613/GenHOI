@@ -7,6 +7,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 FILES = [
     "README.md",
+    "assets/eccv2026.svg",
     "requirements.txt",
     "environment.yml",
     ".gitignore",

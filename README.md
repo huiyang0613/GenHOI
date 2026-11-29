@@ -1,6 +1,6 @@
 # GenHOI
 
-[![ECCV 2026](https://img.shields.io/badge/ECCV-2026-blue)](https://arxiv.org/abs/2603.19013)
+[![ECCV 2026](assets/eccv2026.svg)](https://arxiv.org/abs/2603.19013)
 
 PyTorch implementation of [**GenHOI: Generalized Hand-Object Pose Estimation with Occlusion Awareness**](https://arxiv.org/abs/2603.19013), with training and evaluation on DexYCB and HO3Dv2.
 

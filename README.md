@@ -115,8 +115,6 @@ hf download biubiu0613/GenHOI dexycb_s3.pth ho3d_dinov2.pth \
 | DexYCB | [dexycb_s3.pth](https://huggingface.co/biubiu0613/GenHOI/resolve/main/dexycb_s3.pth?download=true) | ResNet-50 |
 | HO3Dv2 | [ho3d_dinov2.pth](https://huggingface.co/biubiu0613/GenHOI/resolve/main/ho3d_dinov2.pth?download=true) | Frozen DINOv2 ViT-B/14 |
 
-DexYCB weights use a right-hand **S3 train+val, 17/3** subset rather than strict official 15/2/3 S3. HO3D weights use the official v2 split with an unseen pitcher; checkpoint selection uses seen-object ADD-S. Both checkpoints contain inference weights without optimizer state.
-
 ## 4. Evaluation
 
 Prepare the assets and local configurations above, then run:

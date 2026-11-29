@@ -162,8 +162,7 @@ If you find this project useful, please cite:
   title={GenHOI: Generalized Hand-Object Pose Estimation with Occlusion Awareness},
   author={Hui Yang and Wei Sun and Jian Liu and Jian Xiao and Tao Xie and Hossein Rahmani and Ajmal Saeed Mian and Nicu Sebe and Gim Hee Lee},
   booktitle={European Conference on Computer Vision (ECCV)},
-  year={2026},
-  url={https://arxiv.org/abs/2603.19013}
+  year={2026}
 }
 ```
 

@@ -1,5 +1,7 @@
 # GenHOI
 
+[![ECCV 2026](https://img.shields.io/badge/ECCV-2026-blue)](https://arxiv.org/abs/2603.19013)
+
 PyTorch implementation of [**GenHOI: Generalized Hand-Object Pose Estimation with Occlusion Awareness**](https://arxiv.org/abs/2603.19013), with training and evaluation on DexYCB and HO3Dv2.
 
 [arXiv](https://arxiv.org/abs/2603.19013) · [Pretrained models](https://huggingface.co/biubiu0613/GenHOI) · [Text and annotations](https://huggingface.co/datasets/biubiu0613/GenHOI-data)
@@ -156,13 +158,12 @@ HO3D training also needs the [DINOv2 ViT-B/14 initialization](https://dl.fbaipub
 If you find this project useful, please cite:
 
 ```bibtex
-@misc{yang2026genhoi,
+@inproceedings{yang2026genhoi,
   title={GenHOI: Generalized Hand-Object Pose Estimation with Occlusion Awareness},
   author={Hui Yang and Wei Sun and Jian Liu and Jian Xiao and Tao Xie and Hossein Rahmani and Ajmal Saeed Mian and Nicu Sebe and Gim Hee Lee},
+  booktitle={European Conference on Computer Vision (ECCV)},
   year={2026},
-  eprint={2603.19013},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV}
+  url={https://arxiv.org/abs/2603.19013}
 }
 ```
 

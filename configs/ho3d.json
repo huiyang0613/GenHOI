@@ -1,0 +1,13 @@
+{
+  "ho3d_data_dir": "datasets/HO3D_v2",
+  "ho3d_sdf_dir": "datasets/HO3D_SDF",
+  "object_models_dir": "datasets/ycb_models",
+  "ho3d_grasp_labels": "datasets/HO3D_v2/grasp_test.npy",
+  "annotation_dir": "datasets/annotations",
+  "simple_object_models_dir": "datasets/simple_ycb_models",
+  "bert_model_dir": "bert-base-uncased",
+  "mano_model_dir": "tool/mano_models",
+  "dinov2_repo_dir": "external/dinov2",
+  "dinov2_weights_path": "ckpts/dinov2_vitb14_pretrain.pth",
+  "output_dir": "outputs/ho3d"
+}

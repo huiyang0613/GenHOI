@@ -1,0 +1,33 @@
+# Python and editors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+.agents/
+.DS_Store
+
+# Local data, licensed assets, training artifacts, and release archives
+config.local.json
+*.local.json
+external/
+datasets/
+downloads/
+outputs/
+ckpts/
+checkpoints/
+bert-base-uncased/
+tool/mano_models/*.pkl
+dist/
+*.log
+*.pth
+*.pth.tar
+*.npy
+*.npz
+*.pkl
+*.dat
+*.zip
+*.tar.gz
+*.egg-info/
+build/

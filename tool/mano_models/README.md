@@ -1,0 +1,1 @@
+Place MANO_LEFT.pkl and MANO_RIGHT.pkl here, or set mano_model_dir in your path configuration. Obtain the model files from https://mano.is.tue.mpg.de/ under the provider's terms. These files are not included in the source release.

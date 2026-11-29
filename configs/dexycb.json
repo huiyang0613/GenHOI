@@ -1,0 +1,10 @@
+{
+  "dexycb_data_dir": "datasets/DexYCB",
+  "fast_data_dir": "datasets/DexYCB",
+  "image_fast_path": "datasets/DexYCB",
+  "annotation_dir": "datasets/annotations",
+  "simple_object_models_dir": "datasets/simple_ycb_models",
+  "bert_model_dir": "bert-base-uncased",
+  "mano_model_dir": "tool/mano_models",
+  "output_dir": "outputs/dexycb"
+}
